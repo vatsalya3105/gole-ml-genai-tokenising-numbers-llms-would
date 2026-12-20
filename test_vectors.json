@@ -1,0 +1,67 @@
+[
+  {
+    "number": 7,
+    "golePairs": [
+      "07"
+    ],
+    "goleCount": 1,
+    "toGole": "07",
+    "toGolePUA": ""
+  },
+  {
+    "number": 42,
+    "golePairs": [
+      "42"
+    ],
+    "goleCount": 1,
+    "toGole": "42",
+    "toGolePUA": ""
+  },
+  {
+    "number": 1234,
+    "golePairs": [
+      "12",
+      "34"
+    ],
+    "goleCount": 2,
+    "toGole": "1234",
+    "toGolePUA": ""
+  },
+  {
+    "number": 123456,
+    "golePairs": [
+      "12",
+      "34",
+      "56"
+    ],
+    "goleCount": 3,
+    "toGole": "123456",
+    "toGolePUA": ""
+  },
+  {
+    "number": 98765432,
+    "golePairs": [
+      "98",
+      "76",
+      "54",
+      "32"
+    ],
+    "goleCount": 4,
+    "toGole": "98765432",
+    "toGolePUA": ""
+  },
+  {
+    "number": 123456789012,
+    "golePairs": [
+      "12",
+      "34",
+      "56",
+      "78",
+      "90",
+      "12"
+    ],
+    "goleCount": 6,
+    "toGole": "123456789012",
+    "toGolePUA": ""
+  }
+]
